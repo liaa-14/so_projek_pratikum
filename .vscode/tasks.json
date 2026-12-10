@@ -1,0 +1,1 @@
+{"version":"2.0.0","tasks":[{"label":"build","type":"shell","command":"g++ -std=c++17 main.cpp -o simulator -pthread","group":{"kind":"build","isDefault":true}}]}
